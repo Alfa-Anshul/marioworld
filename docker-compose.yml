@@ -1,0 +1,11 @@
+version: '3.8'
+services:
+  marioworld:
+    build: .
+    ports:
+      - "3456:80"
+    volumes:
+      - mario_data:/data
+    restart: unless-stopped
+volumes:
+  mario_data:
